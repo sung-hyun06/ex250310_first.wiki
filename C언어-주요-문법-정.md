@@ -158,8 +158,8 @@ struct Person {
     char name[50];
     int age;
 };
-13. 동적 메모리 할당 (Dynamic Memory Allocation)
 ```
+13. 동적 메모리 할당 (Dynamic Memory Allocation)
 ```c
 동적 메모리 할당은 프로그램 실행 중에 메모리를 할당받는 방식입니다.
 
